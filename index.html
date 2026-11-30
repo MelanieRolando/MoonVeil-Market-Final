@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MoonVeil Market | Tienda Gamer</title>
+
+    <meta name="description" content="Descubrí MoonVeil Market, una tienda gamer con videojuegos, accesorios, coleccionables y ropa para amantes del gaming.">
+
+    <meta name="author" content="MoonVeil Market">
+
+    <meta name="robots" content="index, follow">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Parisienne&family=Lato:wght@400;700&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <script src="js/api.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="menu">
+
+            <a href="#inicio" class="logo">
+                <img src="img/logo.png" alt="MoonVeil Market">
+            </a>
+
+            <div class="menu-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#tienda">Tienda</a>
+            <a href="#resenas">Reseñas</a>
+            <a href="#contacto">Contacto</a>
+
+            <button type="button" class="carrito" id="abrir-carrito">
+            <i class="fas fa-shopping-cart"></i>
+            Carrito
+            <span id="contador-carrito">0</span>
+            </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Panel lateral del carrito -->
+<aside class="carrito-panel" id="carrito-panel">
+
+    <div class="carrito-header">
+        <h2>Tu carrito</h2>
+
+        <button type="button" id="cerrar-carrito" aria-label="Cerrar carrito">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div id="carrito-productos">
+        <!-- Los productos agregados aparecerán aquí -->
+    </div>
+
+    <div class="carrito-footer">
+        <p>Total: <span id="carrito-total">$0.00</span></p>
+
+        <button type="button" id="finalizar-compra">
+            Finalizar compra
+        </button>
+    </div>
+
+</aside>
+
+<!-- Fondo oscuro detrás del panel -->
+<div class="carrito-overlay" id="carrito-overlay"></div>
+
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-contenido">
+
+                <p class="hero-subtitulo">
+                    Tu rincón gamer favorito
+                </p>
+
+                <img
+                    src="img/moonveil-market.png"
+                    alt="MoonVeil Market"
+                    class="hero-logo"
+                >
+
+                <p>
+                    Videojuegos, accesorios, coleccionables y mucho más
+                    para quienes aman jugar con estilo.
+                </p>
+
+                <a href="#tienda" class="boton">
+                    Explorar tienda
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="tienda" id="tienda">
+
+            <h2 class="titulo-seccion">
+                Nuestra tienda
+            </h2>
+
+            
+        <nav class="categorias" aria-label="Categorías de productos">
+        <ul>
+            <li>
+                <a href="#" data-categoria="destacados">Destacados</a>
+            </li>
+            <li>
+                <a href="#" data-categoria="videojuegos">Videojuegos</a>
+            </li>
+            <li>
+                <a href="#" data-categoria="accesorios">Accesorios</a>
+            </li>
+            <li>
+                <a href="#" data-categoria="coleccionables">Coleccionables</a>
+            </li>
+            <li>
+                <a href="#" data-categoria="ropa">Ropa</a>
+        </li>
+        </ul>
+        </nav>
+
+
+        <div class="productos" id="contenedor-productos">
+        </div>    
+
+        </section>
+
+
+        <section class="resenas" id="resenas">
+
+            <h2 class="titulo-seccion">
+                Lo que dicen nuestros clientes
+            </h2>
+
+            <div class="contenedor-resenas">
+
+
+                <article class="card-resena">
+
+                    <div class="estrellas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Todo llegó perfecto y el packaging era demasiado lindo.
+                        Definitivamente volvería a comprar.
+                    </p>
+
+                    <h3>
+                        Sofía
+                    </h3>
+
+                    <span>
+                        Compra verificada
+                    </span>
+
+                </article>
+
+
+                <article class="card-resena">
+
+                    <div class="estrellas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Encontré accesorios preciosos para mi setup.
+                        La tienda tiene una estética hermosa.
+                    </p>
+
+                    <h3>
+                        Valentina
+                    </h3>
+
+                    <span>
+                        Compra verificada
+                    </span>
+
+                </article>
+
+
+                <article class="card-resena">
+
+                    <div class="estrellas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        Compré un juego y unos keycaps. Todo llegó rápido
+                        y estoy encantada con mi compra.
+                    </p>
+
+                    <h3>
+                        Camila
+                    </h3>
+
+                    <span>
+                        Compra verificada
+                    </span>
+
+                </article>
+
+
+                <article class="card-resena">
+
+                    <div class="estrellas">
+                        ★★★★★
+                    </div>
+
+                    <p>
+                        La atención fue excelente y mi pedido llegó hermoso
+                        y muy bien preparado.
+                    </p>
+
+                    <h3>
+                        Lucía
+                    </h3>
+
+                    <span>
+                        Compra verificada
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="contacto" id="contacto">
+
+            <h2 class="titulo-seccion">
+                Contactanos
+            </h2>
+
+            <form
+                class="formulario"
+                action="https://formspree.io/f/mrpebzow"
+                method="POST"
+            >
+
+                <div>
+
+                    <label for="nombre">
+                        Nombre
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Tu nombre"
+                        required
+                    >
+
+                </div>
+
+
+                <div>
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="tu@email.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mensaje">
+
+                    <label for="mensaje">
+                        Mensaje
+                    </label>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="6"
+                        placeholder="Escribinos tu consulta..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="boton">
+                    Enviar mensaje
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            MoonVeil Market
+        </div>
+
+        <div class="footer-redes">
+
+        <a href="mailto:kh4leesi@gmail.com" aria-label="Email">
+        <i class="fas fa-envelope"></i>
+        </a>
+
+        <a href="https://wa.me/5491133642285" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.behance.net/melanierolando" target="_blank" rel="noopener noreferrer" aria-label="Behance">
+        <i class="fab fa-behance"></i>
+        </a>
+
+        </div>
+
+        <p>
+            © 2026 MoonVeil Market · Todos los derechos reservados.
+        </p>
+
+    </footer>
+    <div id="notificacion-toast" class="notificacion-toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>

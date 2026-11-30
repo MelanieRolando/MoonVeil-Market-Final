@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": "moon-001",
+    "nombre": "Resident Evil Requiem",
+    "categoria": "videojuegos",
+    "destacado": true,
+    "descripcion": "Una nueva pesadilla comienza en Raccoon City, donde Leon y Grace se enfrentan a una aterradora amenaza.",
+    "precio": 34.99,
+    "imagen": "img/requiem.png"
+  },
+  {
+    "id": "moon-002",
+    "nombre": "Infinity Nikki",
+    "categoria": "videojuegos",
+    "destacado": true,
+    "descripcion": "Explora un mundo mágico lleno de paisajes encantadores, criaturas adorables y aventuras inolvidables.",
+    "precio": 14.99,
+    "imagen": "img/Nikki.png"
+  },
+  {
+    "id": "moon-003",
+    "nombre": "Pink Headset",
+    "categoria": "accesorios",
+    "destacado": true,
+    "descripcion": "Auriculares cómodos y delicados para completar tu setup gamer.",
+    "precio": 49.99,
+    "imagen": "img/auriculares.jpg"
+  },
+  {
+    "id": "moon-004",
+    "nombre": "Figura de Ellie",
+    "categoria": "coleccionables",
+    "destacado": true,
+    "descripcion": "Figura coleccionable de Ellie de The Last of Us, perfecta para los fans de la saga.",
+    "precio": 29.99,
+    "imagen": "img/ellie.png"
+  },
+  {
+    "id": "moon-005",
+    "nombre": "Dreamy Mousepad",
+    "categoria": "accesorios",
+    "destacado": true,
+    "descripcion": "Un mousepad amplio y cómodo para darle estilo a tu espacio de juego.",
+    "precio": 24.99,
+    "imagen": "img/mousepad.jpg"
+  },
+  {
+    "id": "moon-006",
+    "nombre": "Remera Ada Wong",
+    "categoria": "ropa",
+    "destacado": true,
+    "descripcion": "Remera de algodón con diseño de Ada Wong, perfecta para los fans de Resident Evil.",
+    "precio": 29.99,
+    "imagen": "img/remera-ada.png"
+  },
+  {
+    "id": "moon-007",
+    "nombre": "Pastel PlayStation Controller",
+    "categoria": "accesorios",
+    "destacado": true,
+    "descripcion": "Un control cómodo y elegante para acompañarte en todas tus partidas.",
+    "precio": 44.99,
+    "imagen": "img/joystick.jpg"
+  },
+  {
+    "id": "moon-008",
+    "nombre": "Dreamy Keyboard",
+    "categoria": "accesorios",
+    "destacado": true,
+    "descripcion": "Teclado compacto y cómodo con diseño pastel para tu setup gamer.",
+    "precio": 34.99,
+    "imagen": "img/keyboard.jpg"
+  }
+]
